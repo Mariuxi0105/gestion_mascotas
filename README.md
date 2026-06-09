@@ -3,7 +3,7 @@
 Este repositorio contiene la solución a la tarea de gestión de mascotas implementada bajo dos metodologías de desarrollo de software: **Programación Tradicional (Estructurada)** y **Programación Orientada a Objetos (POO)**.
 
 ## Datos del Estudiante
-* **Nombre Completo:** Mabela del Cisne Salazar Ren
+* **Nombre Completo:** Mariuxi Jessenia Tejada Mayorga
 * **Asignatura:** Programacion Orientada a Objetos
 * **Lenguaje utilizado:** Python 3
 
